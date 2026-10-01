@@ -7,7 +7,7 @@ daïmōnes is a sovereign AI reasoning engine designed for philosophical inquiry
 ## Core Components
 
 ### 1. Reasoning Engine
-- **Model**: Qwen3.6-27B (open-weight, quantized) via inference runtime
+- **Model**: Qwen3.8-27B via inference runtime
 - **Context Window**: 16,384 tokens
 - **Features**: Flash attention enabled, KV cache (quantized), batch size 512
 - **Inference**: Single GPU deployment (NVIDIA L4 or equivalent), ~60 tokens/second
@@ -104,4 +104,4 @@ For architectural questions or deployment support:
 
 ---
 
-*Last Updated: June 2026*
+*Last Updated: October 2026*
