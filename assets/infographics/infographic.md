@@ -6,35 +6,36 @@
 > come from data/benchmarks/*.json in this repo. See infographic-v3.md header for the verified
 > Sept 19 2026 baseline.
 
-**Last Updated:** 2026-10-01 09:01
+**Last Updated:** 2026-11-01 09:04
 
 ## Current Status
 
-- **Total infographics:** 10
-- **Used this month:** 1
+- **Total infographics:** 12
+- **Used this month:** 12
 - **Never used:** 0
 
 ## Usage Recommendations
 
 **Priority for next month (least used):**
-- Alignment Tax Breakdown (used 2 times)
-- Sovereign vs Corporate (used 2 times)
-- Philosophical Depth (used 2 times)
-- The Corpus Problem (used 2 times)
-- Lyceum in a Box (used 2 times)
+- AI CANNOT CREATE ART (used 1 time)
+- ARBITRARY BOUNDARIES (used 1 time)
+- CLASSICAL STUDIES ARE DYING (used 1 time)
+- IDEOLOGICAL CLUSTER (used 1 time)
+- SILENT CENSORSHIP (used 1 time)
 
 **Rotation priority (oldest last used):**
-- Alignment Tax Breakdown (45 days ago)
-- Sovereign vs Corporate (43 days ago)
-- Philosophical Depth (41 days ago)
-- The Corpus Problem (39 days ago)
-- Lyceum in a Box (36 days ago)
+- The Corpus Problem (10 days ago)
+- VIRTUE ETHICS MISUNDERSTOOD (9 days ago)
+- AI CANNOT CREATE ART (9 days ago)
+- ARBITRARY BOUNDARIES (8 days ago)
+- Benchmark Progression (7 days ago)
 
 ## Next Generation Round: Long-Form Infographics
 
 **Format:** Long-form, vertical infographics (scrollable)
 **Dimensions:** 1200×4000px (or taller)
 **Style:** Data-dense, multi-panel, storytelling approach
+**Live prompt source:** `infographic-v3.md` — do not regenerate images from the archived prompts below
 **Content Ideas:**
 - Complete "Alignment Tax Breakdown" with flow diagrams
 - Full reasoning journey from question to answer
