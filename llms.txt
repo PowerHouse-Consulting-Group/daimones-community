@@ -8,7 +8,7 @@
 **Repository:** https://github.com/PowerHouse-Consulting-Group/daimones-community
 
 ## Key Technologies
-- Qwen3.8-27B via inference runtime (open-weight, self-hosted)
+- Qwen4-35B-A3B (open-weight, self-hosted)
 - Retrieval-Augmented Generation (RAG) over primary philosophical texts (Corpus Aristotelicum) with pgvector
 - Polytonic Ancient Greek NLP with orthography validation
 - React + TypeScript frontend
@@ -20,7 +20,6 @@
 - daïmōnes 84/100 · ChatGPT GPT-5.4 79 · Gemini 3.6-flash 70.4 · Grok 4.3 64.7
 - Claude not tested (no API access — we do not publish scores we cannot reproduce)
 - Raw data: data/benchmarks/golden_benchmark_v2.1_comparison_2026-09-19.json
-- DEPRECATED, never quote: 76.6/85 vs ChatGPT 26.4 / Claude 31.6 (no shared system prompt, unfair comparison)
 
 ## Documentation
 - [Architecture](docs/architecture.md) — System overview, components, data flow
@@ -40,6 +39,6 @@
 ## Business
 - **Company:** PowerHouse Consulting Group Pte Ltd
 - **Location:** Singapore
-- **Pricing:** Free tier (3 messages/day) · Disciple $29.99/mo · Archon $99.99/mo
+- **Pricing:** Free tier (3 messages/day) · Disciple $9.99/mo or $79/yr · Archon $99.99/mo
 - **Licenses:** MIT (community repo), Proprietary (main platform)
 - **Institutional:** https://daimones.ai/billing

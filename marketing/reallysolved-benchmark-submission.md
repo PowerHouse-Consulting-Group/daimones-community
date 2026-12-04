@@ -2,10 +2,9 @@
 
 ## Overview
 
-daïmōnes is a sovereign AI platform for philosophy and classical thought — the Digital Lyceum. Built on Qwen3.8-27B with RAG over Aristotelian corpus, deployed on self-hosted infrastructure.
+daïmōnes is a sovereign AI platform for philosophy and classical thought — the Digital Lyceum. Built on Qwen4 with RAG over Aristotelian corpus, deployed on self-hosted infrastructure.
 
-**Model:** Qwen3.8-27B (open-weight)
-**Context:** 16K tokens
+**Model:** Qwen3.8-27B (open-weights, quantized) — benchmark run of 19 Sept 2026; production now runs Qwen4
 **Temperature:** 0.45 (production setting)
 **Endpoint:** https://daimones.ai (production API on port 5000)
 
@@ -112,20 +111,20 @@ Protocol: all models received the IDENTICAL Aristotle system prompt (aristotle_s
 - Reasoning is a photo finish (13.5–15.0) under equal prompt conditions — the rubric rewards explicit syllogistic markers, which instructed commercial models emit mechanically. We do not claim a Reasoning lead.
 - A solo operator on a ~$600/month VM, running a quantized open-weights model, equals or exceeds trillion-dollar frontier labs on the benchmark those labs are not built for. Specialization beats generality where specialization matters.
 
-**Historical note:** Earlier submissions of this document cited "ChatGPT (GPT-4) 26.4" and "Claude (Anthropic) 31.6". Those figures predate the reproducible protocol, have no surviving raw run data, and are superseded by the September 19, 2026 verification above. Claude is omitted because no API access exists to run it under the same protocol; we do not publish scores we cannot reproduce.
+**Historical note:** Earlier submissions of this document cited figures that predate the reproducible protocol, have no surviving raw run data, and were produced without the shared system prompt. They have been retired and must not be quoted.
 
 ## What Makes daïmōnes Different
 
 1. **Sovereign infrastructure:** Self-hosted on Google Cloud VM, no API dependencies
 2. **Specialized RAG:** Curated corpus of Aristotelian texts with polytonic Greek preservation
-3. **Quantized efficiency:** quantized quantization runs on single L4 GPU ($0.70/hr on-demand)
+3. **Quantized efficiency:** a quantized open-weights model runs on a single L4 GPU ($0.70/hr on-demand)
 4. **Uncensored reasoning:** No RLHF filtering — direct Aristotelian dialectic
 5. **Philosophy-first:** Optimized for classical thought, not general-purpose chat
 
 ## Technical Details
 
 - **Backend:** Node.js + TypeScript + Express
-- **LLM:** inference runtime serving Qwen3.8-27B
+- **LLM:** self-hosted open-weights serving (Qwen3.8-27B at run time; production now Qwen4)
 - **RAG:** Custom retriever with Greek text preservation
 - **CMS:** Directus (self-hosted PostgreSQL)
 - **Deployment:** /opt/daimones/ on Ubuntu 22.04 LTS

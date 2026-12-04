@@ -21,7 +21,7 @@ This is the same architecture that runs the public platform at daimones.ai — a
 
 | Layer | Component | Role |
 |-------|-----------|------|
-| Inference | inference server (inference runtime) | Open-weight model serving, OpenAI-compatible API, [serving details removed] |
+| Inference | inference server (inference runtime) | Open-weight model serving, OpenAI-compatible API |
 | Retrieval | RAG service + reranker | Embedding retrieval over the licensed primary-source corpus (Corpus Aristotelicum and extensions), cross-encoder reranking |
 | Data | PostgreSQL 15 + pgvector | Conversation store, embeddings, CMS content |
 | CMS | Directus (self-hosted) | Article/content management, multilingual (EN/EL) publishing |
@@ -85,7 +85,7 @@ For grant-funded deployments (NSF, Horizon Europe), the self-hosted architecture
 3. Validate polytonic Greek orthography with your department's specialists via the Aristotle Feedback workflow ([issue template](../.github/ISSUE_TEMPLATE/aristotle_feedback.md)).
 4. Pilot with one seminar group for one term; measure engagement and answer quality against your own criteria.
 
-We publish our losses as well as our wins: Claude could not be tested (no API access) and we say so rather than estimating; earlier benchmark runs (76.6 vs 26.4/31.6) were **deprecated** because commercial models lacked the shared system prompt — an unfair comparison we retired rather than marketed.
+We publish our losses as well as our wins: Claude could not be tested (no API access) and we say so rather than estimating; earlier benchmark runs (pre-shared-prompt runs) were **deprecated** because commercial models lacked the shared system prompt — an unfair comparison we retired rather than marketed.
 
 ## 8. Getting Started
 

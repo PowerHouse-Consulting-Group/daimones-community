@@ -6,12 +6,12 @@
 > come from data/benchmarks/*.json in this repo. See infographic-v3.md header for the verified
 > Sept 19 2026 baseline.
 
-**Last Updated:** 2026-11-01 09:04
+**Last Updated:** 2026-12-01 09:00
 
 ## Current Status
 
 - **Total infographics:** 12
-- **Used this month:** 12
+- **Used this month:** 0
 - **Never used:** 0
 
 ## Usage Recommendations
@@ -24,11 +24,11 @@
 - SILENT CENSORSHIP (used 1 time)
 
 **Rotation priority (oldest last used):**
-- The Corpus Problem (10 days ago)
-- VIRTUE ETHICS MISUNDERSTOOD (9 days ago)
-- AI CANNOT CREATE ART (9 days ago)
-- ARBITRARY BOUNDARIES (8 days ago)
-- Benchmark Progression (7 days ago)
+- The Corpus Problem (40 days ago)
+- VIRTUE ETHICS MISUNDERSTOOD (39 days ago)
+- AI CANNOT CREATE ART (39 days ago)
+- ARBITRARY BOUNDARIES (38 days ago)
+- Benchmark Progression (37 days ago)
 
 ## Next Generation Round: Long-Form Infographics
 
@@ -50,7 +50,7 @@
 
 ## 1. THE ALIGNMENT TAX
 
-A dark cyberpunk infographic in the style of a data-driven corporate report fused with ancient Greek temple aesthetics, featuring three horizontal bars stacked vertically against a deep black background (#0a0a0a) with faded circuit board patterns merging into classical column fragments. The top bar, labeled "daïmōnes 76.6/100," stretches full-width in brilliant cyan with a golden glow emanating from its edges, while the middle bar labeled "ChatGPT 26.4 (-65%)" is dramatically shortened to one-third width in a harsh red with broken chain links hovering around it, and the bottom bar labeled "Claude 31.6 (-59%)" sits at two-fifths width in burnt orange with similar broken chains. The title "THE ALIGNMENT TAX" appears in large gold serif typography at the top, with a subtitle reading "Corporate safety filters degrade reasoning by 59-65%" in clean white sans-serif below. Ghost text fragments of "RLHF" and "Constitutional AI" float faintly in the background. All text is perfectly legible, high contrast, professional infographic style.
+A dark cyberpunk infographic in the style of a data-driven corporate report fused with ancient Greek temple aesthetics, featuring three horizontal bars stacked vertically against a deep black background (#0a0a0a) with faded circuit board patterns merging into classical column fragments. The top bar, labeled "daïmōnes 84/100," stretches full-width in brilliant cyan with a golden glow emanating from its edges, while the middle bar labeled "ChatGPT 79 (-6%)" is shortened to nine-tenths width in a harsh red with broken chain links hovering around it, and the bottom bar labeled "Gemini 70.4 (-16%)" sits at five-sixths width in burnt orange with similar broken chains. The title "THE ALIGNMENT TAX" appears in large gold serif typography at the top, with a subtitle reading "Corporate safety filters degrade reasoning by 59-65%" in clean white sans-serif below. Ghost text fragments of "RLHF" and "Constitutional AI" float faintly in the background. All text is perfectly legible, high contrast, professional infographic style.
 
 ## 2. REASONING BY DOMAIN
 
