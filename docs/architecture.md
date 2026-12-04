@@ -7,9 +7,7 @@ daïmōnes is a sovereign AI reasoning engine designed for philosophical inquiry
 ## Core Components
 
 ### 1. Reasoning Engine
-- **Model**: Qwen3.8-27B-UD-Q5_K_M via llama.cpp
-- **Context Window**: 16,384 tokens
-- **Features**: Flash attention enabled, quantized KV cache (q4_0), batch size 512
+- **Model**: Qwen4-35B-A3B (open-weights, self-hosted)
 - **Inference**: Single GPU deployment (NVIDIA L4 or equivalent), ~60 tokens/second
 
 ### 2. Retrieval-Augmented Generation (RAG)
@@ -55,7 +53,7 @@ User Query → Frontend → Backend API → RAG Pipeline
                                           ↓
                                     Reranking + Context Assembly
                                           ↓
-                                    LLM Inference (llama.cpp)
+                                    LLM Inference (open-weight server)
                                           ↓
                                     Response → User
 ```
@@ -88,7 +86,7 @@ User Query → Frontend → Backend API → RAG Pipeline
 - **Single GPU**: Not designed for high-traffic consumer applications
 - **No Fine-tuning**: Zero-shot with RAG (fine-tuning roadmap TBD)
 - **Language Support**: English + Polytonic Greek (Modern Greek via transliteration)
-- **Context Limit**: 16K tokens (longer conversations require summarization)
+- **Context Limit**: longer conversations require summarization
 
 ## Roadmap
 

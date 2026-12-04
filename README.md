@@ -16,7 +16,7 @@
 Most AI assistants are optimized to avoid offense, not to find truth. daïmōnes takes the opposite bet: a self-hosted AI that reasons dialectically, cites primary philosophical sources, and refuses alignment theater.
 
 - **Aristotle is the first persona** — he answers in polytonic Ancient Greek first, then in English translation, grounded in the Corpus Aristotelicum.
-- **Sovereign stack** — open-weight model (Qwen3.8-27B, quantized) with retrieval over primary texts, running on a single VM at ~$600/month. No corporate filtering layer.
+- **Sovereign stack** — open-weight model (Qwen4, quantized) with retrieval over primary texts, running on a single VM at ~$600/month. No corporate filtering layer.
 - **Verifiable claims** — we publish our benchmark methodology, questions, and raw data in this repo ([data/benchmarks/](data/benchmarks/)) so anyone can reproduce or challenge our numbers.
 
 ## Try it now
@@ -24,7 +24,7 @@ Most AI assistants are optimized to avoid offense, not to find truth. daïmōnes
 | Where | What |
 |-------|------|
 | **[Live demo (HuggingFace Space)](https://huggingface.co/spaces/thevasilis/daimones)** | Talk to Aristotle in two clicks. No signup. Single-turn, rate-limited. |
-| **[daimones.ai](https://daimones.ai)** | Full platform: saved conversations, free tier (3 messages/day), Disciple ($29.99/mo) and Archon ($99.99/mo) plans. |
+| **[daimones.ai](https://daimones.ai)** | Full platform: saved conversations, free tier (3 messages/day), Disciple ($9.99/mo or $79/yr) and Archon ($99.99/mo) plans. |
 | **[Blog](https://daimones.ai/blog)** | 40+ long-form articles on alignment, sovereign AI, and classical philosophy (EN + EL). |
 | **[Blog mirror](https://daimones.hashnode.dev)** | Same articles on Hashnode. |
 | **[Whitepaper](https://daimones.ai/academic)** | *The Alignment Tax* — academic-facing research summary. |
@@ -43,7 +43,7 @@ Most AI assistants are optimized to avoid offense, not to find truth. daïmōnes
 
 Raw run data: [`data/benchmarks/golden_benchmark_v2.1_comparison_2026-09-19.json`](data/benchmarks/golden_benchmark_v2.1_comparison_2026-09-19.json) · Methodology write-up: [blog post](https://daimones.ai/blog/sovereign-ai-beats-frontier-models-aristotelian-benchmark)
 
-> Note: earlier figures circulating (76.6/85 vs "ChatGPT 26.4 / Claude 31.6") are **deprecated** — those runs lacked the shared system prompt and are not a fair comparison. The table above supersedes them.
+> Note: figures are from the 19 September 2026 run on Qwen3.8-27B with the shared Aristotle prompt and RAG active. Production now runs Qwen4; a validated Qwen4 re-run will be published separately.
 
 ---
 

@@ -16,7 +16,7 @@
 | 2 — Why daïmōnes | Day 1 | Differentiate from corporate AI | Try a hard question |
 | 3 — Feature spotlight | Day 3 | Show depth | Explore a philosopher |
 | 4 — Social proof | Day 5 | Build trust | Read whitepaper / case study |
-| 5 — Offer | Day 7 | Convert to paid | Start 7-day free trial |
+| 5 — Offer | Day 7 | Convert to paid | Start 14-day free trial |
 | 6 — Re-engagement | Day 14 (if inactive) | Bring them back | Ask Aristotle now |
 | 7 — Last chance | Day 21 (if still free) | Final conversion push | Upgrade to Disciple |
 
@@ -121,7 +121,7 @@ But the platform is built to go deeper:
 
 Free tier gives you 3 messages per day. That's enough to test the engine.
 
-If you want unlimited dialogue, citations, and early access to new personas, the Disciple plan is $29.99/month with a 7-day free trial.
+If you want unlimited dialogue, citations, and early access to new personas, the Disciple plan is $9.99/month (or $79/year) with a 14-day free trial.
 
 Explore features: https://daimones.ai/#features?utm_source=mailchimp&utm_medium=email&utm_campaign=onboarding&utm_content=features
 
@@ -171,7 +171,7 @@ Download it free: https://daimones.ai/whitepaper/the-alignment-tax?utm_source=ma
 
 **Subject:** Your free trial is waiting
 
-**Preview text:** 7 days free. No commitment. Cancel anytime.
+**Preview text:** 14 days free. No commitment. Cancel anytime.
 
 **Body:**
 
@@ -186,7 +186,7 @@ What you get:
 ✓ Unlimited messages
 ✓ Full conversation history and search
 ✓ Citations from the Corpus Aristotelicum
-✓ 7-day free trial, then $29.99/month
+✓ 14-day free trial, then $9.99/month or $79/year
 
 Start trial: https://daimones.ai/pricing?utm_source=mailchimp&utm_medium=email&utm_campaign=onboarding&utm_content=trial_offer
 
@@ -241,7 +241,7 @@ You have been on daïmōnes for three weeks.
 
 If the free tier is enough, keep it. It stays free forever.
 
-If you want more — unlimited dialogue, citations, voice mode, and early access — the Disciple plan is $29.99/month after a 7-day free trial.
+If you want more — unlimited dialogue, citations, voice mode, and early access — the Disciple plan is $9.99/month (or $79/year) after a 14-day free trial.
 
 Start your trial: https://daimones.ai/pricing?utm_source=mailchimp&utm_medium=email&utm_campaign=onboarding&utm_content=last_chance
 

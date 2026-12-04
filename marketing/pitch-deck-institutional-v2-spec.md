@@ -3,7 +3,7 @@
 **Source deck:** Google Slides `1yfp8NhRzoxKFCA3u0hMTq_8IKfddvN_9BLJrQ3bX7sM` ("Pitch Deck — Institutional Version A", July 2026, 10 slides)
 **Status:** Replacement copy for every slide. Paste-ready. Follows the Unified Partner Sales Guide v2.0, Pricing v2 (Oct 2026), and the Sept 19 2026 Golden Benchmark v2.1 scored run.
 **Hard rules baked into this spec:**
-- Benchmark numbers ONLY from Golden Benchmark v2.1 (Sept 19 2026): daïmōnes 84, ChatGPT GPT-5.4 79, Gemini 3.6-flash 70.4, Grok 4.3 64.7. The old 76.6 / 26.4 / 31.6 figures are DEPRECATED — never shown publicly. No Claude claims (never tested).
+- Benchmark numbers ONLY from Golden Benchmark v2.1 (Sept 19 2026): daïmōnes 84, ChatGPT GPT-5.4 79, Gemini 3.6-flash 70.4, Grok 4.3 64.7. The old pre-shared-prompt figures are DEPRECATED — never shown publicly. No Claude claims (never tested).
 - No public €15K–€225K licensing ladder (removed in Pricing v2). No free trials — all pilots are paid.
 - Two product lines, never mixed: daïmōnes Platform (hosted sovereign) vs Lyceum in a Box (on-premise, PowerHouse Consulting Group, no public prices).
 - Brand: "daïmōnes" in prose; URLs/emails always ASCII "daimones.ai".
@@ -115,7 +115,7 @@ Shared guarantees — both models:
   • Complete audit trail, every query logged
   • You own your data, corpora, and outputs
 
-Stack: llama.cpp / vLLM · Directus · PostgreSQL + pgvector · React + TypeScript
+Stack: open-weight LLM server · Directus · PostgreSQL + pgvector · React + TypeScript
 On-premise minimum: one 32GB+ GPU
 ```
 
@@ -128,7 +128,7 @@ Design notes: current slide is structurally sound — keep the flow diagram but 
 
 ## SLIDE 5 — Golden Benchmark (FULL REBUILD — critical)
 
-**The current slide is forbidden content**: it shows the deprecated July figures (76.6 / 26.4 / 31.6, Claude) which were produced without a shared system prompt and must never appear publicly again.
+**The current slide is forbidden content**: it shows the deprecated July figures (pre-shared-prompt runs) which were produced without a shared system prompt and must never appear publicly again.
 
 **Replacement copy (September 19 2026 scored run):**
 
@@ -306,6 +306,6 @@ Design notes: style the two contact blocks as distinct gold-bordered cards — t
 - [ ] Dark scrim/panel behind EVERY text block on photo backgrounds
 - [ ] Replace all emoji (padlocks, ✅) with gold vector icons
 - [ ] One left margin per slide; close all table grids
-- [ ] No deprecated benchmark numbers anywhere (76.6/26.4/31.6, Claude)
+- [ ] No deprecated benchmark numbers anywhere (pre-shared-prompt runs)
 - [ ] No €15K–€225K ladder anywhere; no free-trial language anywhere
 - [ ] Slide 4 + 8 + 10 carry the two-product routing (architect@ vs powerhouseconsulting.group)

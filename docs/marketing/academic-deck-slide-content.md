@@ -128,7 +128,7 @@
 │  • Full control over model behavior and guardrails      │
 │                                                         │
 │  ┌─────────────────────────────────────────────────┐    │
-│  │  Stack: llama.cpp + Qwen3.8-27B + NVIDIA L4     │    │
+│  │  Stack: Qwen4 + NVIDIA L4 (self-hosted)         │    │
 │  │  CMS: Directus (self-hosted)                    │    │
 │  │  DB: PostgreSQL + pgvector                      │    │
 │  │  Frontend: React + TypeScript + Vite            │    │

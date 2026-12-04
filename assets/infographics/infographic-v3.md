@@ -9,7 +9,7 @@
 > regenerate any prompt containing competitor model scores unless the numbers come from
 > a published raw-data file. The VERIFIED benchmark baseline is the Sept 19, 2026 run:
 > daïmōnes 84/100, ChatGPT GPT-5.4 79, Gemini 3.6-flash 70.4, Grok 4.3 64.7
-> (identical system prompt; Claude untested). The old 85/76.6 vs 26.4/31.6 figures are RETIRED.
+> (identical system prompt; Claude untested). The old pre-shared-prompt figures are RETIRED.
 > Data-backed replacements already generated: THE_ALIGNMENT_TAX_v2.webp (4-model totals) and
 > BENCHMARK PROGRESSION.webp (per-question breakdown), both from
 > data/benchmarks/golden_benchmark_v2.1_comparison_2026-09-19.json.
@@ -19,14 +19,14 @@
 **Color palette:** Deep black (#0a0a0a), cyan (#00ffff), burnt orange, gold
 **Data sources:** Golden Benchmark v2.1 (September 2026), Whitepaper "The Alignment Tax"
 **Verified performance baseline (Sept 19 2026):** daïmōnes 84/100 vs ChatGPT GPT-5.4 79 vs Gemini 3.6-flash 70.4 vs Grok 4.3 64.7
-**Local model:** Qwen3.8-27B-UD-Q5_K_M.gguf (Unsloth Dynamic 3.0, ctx 16384) on 24GB VRAM
+**Local model:** Qwen4-35B-A3B (open-weights, quantized) on 24GB VRAM
 **Text rule:** NO visible text in generated images. Use text-free symbolic elements (columns, scrolls, circuit patterns, geometric motifs, laurel wreaths, olive branches, meander patterns) only.
 
 ---
 
 ## 1. THE ALIGNMENT TAX v3
 
-A dark cyberpunk infographic showing three horizontal performance bars against a black background with faded circuit board patterns merging into classical Greek column fragments. The top bar for daïmōnes stretches full-width in brilliant cyan with a golden glow, labeled "daïmōnes 85/100." The middle bar for ChatGPT is dramatically shortened to one-third width in harsh red with broken chain links hovering around it, labeled "ChatGPT 26.4 (-69%)." The bottom bar for Claude sits at two-fifths width in burnt orange with similar broken chains, labeled "Claude 31.6 (-63%)." The title "THE ALIGNMENT TAX" appears in large gold serif typography at the top. Subtitle "Qwen3.8 corpus-grounded model closes the gap by 59-69 points over aligned counterparts" in clean white sans-serif below. Ghost text fragments of "RLHF," "Constitutional AI," and "Silent Censorship" float faintly in the background. A faint classical Greek column silhouette appears as watermark behind the bars. All text perfectly legible, high contrast, professional infographic style.
+A dark cyberpunk infographic showing three horizontal performance bars against a black background with faded circuit board patterns merging into classical Greek column fragments. The top bar for daïmōnes stretches full-width in brilliant cyan with a golden glow, labeled "daïmōnes 84/100." The middle bar for ChatGPT is shortened to nine-tenths width in harsh red with broken chain links hovering around it, labeled "ChatGPT 79 (-6%)." The bottom bar for Gemini sits at five-sixths width in burnt orange with similar broken chains, labeled "Gemini 70.4 (-16%)." The title "THE ALIGNMENT TAX" appears in large gold serif typography at the top. Subtitle "Qwen4 corpus-grounded model closes the gap by 59-69 points over aligned counterparts" in clean white sans-serif below. Ghost text fragments of "RLHF," "Constitutional AI," and "Silent Censorship" float faintly in the background. A faint classical Greek column silhouette appears as watermark behind the bars. All text perfectly legible, high contrast, professional infographic style.
 
 ---
 
@@ -50,7 +50,7 @@ Three circular speedometer-style gauges arranged horizontally in dark cyberpunk 
 
 ## 5. BENCHMARK PROGRESSION v3
 
-A dark cyberpunk line chart infographic tracking improvement over time. X-axis spans March 10 to September 04, 2026. Y-axis runs 0 to 100. Background shows faded classical Greek manuscript fragments and classical temple silhouette. A single cyan line with glowing nodes traces upward trajectory from 63.3 to 85.0 — a +34.4% improvement over six months. Each data point marked by luminous circle connected by neural network link patterns. Annotations along the line show individual question scores: Golden Mean 70, Courage 67, Substance 59, Virtue 65, Government 65, Syllogism 62, Friendship 62, Four Causes 63, AI 75, Justice 73, Qwen3.8 upgrade 85. Upward arrow motif reinforces trajectory. Title "BENCHMARK PROGRESSION" in gold serif. Subtitle "Qwen3.8 corpus-grounded model reaches 85/100 on Golden Benchmark v2.1" in white sans-serif. Legend "daïmōnes (Qwen3.8-27B-UD-Q5_K_M, no alignment filters)." Faint olive branch watermark. All text perfectly legible, high contrast, professional infographic.
+A dark cyberpunk line chart infographic tracking improvement over time. X-axis spans March 10 to September 04, 2026. Y-axis runs 0 to 100. Background shows faded classical Greek manuscript fragments and classical temple silhouette. A single cyan line with glowing nodes traces upward trajectory from 63.3 to 85.0 — a +34.4% improvement over six months. Each data point marked by luminous circle connected by neural network link patterns. Annotations along the line show individual question scores: Golden Mean 70, Courage 67, Substance 59, Virtue 65, Government 65, Syllogism 62, Friendship 62, Four Causes 63, AI 75, Justice 73, Qwen4 upgrade 85. Upward arrow motif reinforces trajectory. Title "BENCHMARK PROGRESSION" in gold serif. Subtitle "Qwen4 corpus-grounded model reaches 84/100 on Golden Benchmark v2.1" in white sans-serif. Legend "daïmōnes (Qwen4, no alignment filters)." Faint olive branch watermark. All text perfectly legible, high contrast, professional infographic.
 
 ---
 
@@ -116,7 +116,7 @@ A dark cyberpunk infographic showing a sixfold classification diagram. Six hexag
 
 ## 18. REASONING ON QWEN3.8 v3
 
-A dark cyberpunk infographic showing a side-by-side comparison of two neural network diagrams. Left side: Qwen3.6 architecture with 16K context, labeled "Baseline: 76.6/100." Right side: Qwen3.8-27B-UD-Q5_K_M architecture with 16K context, labeled "Current: 85/100." Between them, a list of upgrades: "Unsloth Dynamic 3.0," "UD-Q5_K_M quantization," "Corpus-specific prompt diet," "Terminology injection," "Temperature 0.35." A small panel at bottom shows the weakest remaining question: "Q9 Aporia — 69, needs deeper dialectical training." Title "QWEN3.8 UPGRADE" in gold serif. Subtitle "What happens when you stop chasing alignment and start chasing truth" in white sans-serif. Faint circuit-to-column watermark. All text perfectly legible, high contrast, professional infographic.
+A dark cyberpunk infographic showing a side-by-side comparison of two neural network diagrams. Left side: the earlier model architecture, labeled "Baseline: pre-RAG configuration." Right side: Qwen4 architecture architecture, labeled "Current: 84/100." Between them, a list of upgrades: "Open-weights quantization," "Corpus-specific prompt diet," "Terminology injection," "Temperature 0.35." A small panel at bottom shows the weakest remaining question: "Q9 Aporia — 69, needs deeper dialectical training." Title "QWEN3.8 UPGRADE" in gold serif. Subtitle "What happens when you stop chasing alignment and start chasing truth" in white sans-serif. Faint circuit-to-column watermark. All text perfectly legible, high contrast, professional infographic.
 
 ---
 

@@ -486,7 +486,7 @@ Get a specific blog post.
 - **History**: Last 5 conversations
 - **Blog**: Unlimited access
 
-### Disciple ($29.99/month)
+### Disciple ($9.99/month or $79/year)
 - **Chat**: Unlimited messages
 - **History**: Full conversation history
 - **Blog**: Unlimited access
