@@ -2,7 +2,7 @@
 
 *For institutional buyers: universities, research departments, and organizations that require AI infrastructure under their own control.*
 
-**Last Updated:** October 2026 · **Contact:** architect@daimones.ai
+**Last Updated:** December 2026 · **Contact:** architect@daimones.ai
 
 ---
 
@@ -21,7 +21,7 @@ This is the same architecture that runs the public platform at daimones.ai — a
 
 | Layer | Component | Role |
 |-------|-----------|------|
-| Inference | llama-server (llama.cpp) | Open-weight model serving, OpenAI-compatible API |
+| Inference | Open-weight model server | Model serving behind an OpenAI-compatible API |
 | Retrieval | RAG service + reranker | Embedding retrieval over the licensed primary-source corpus (Corpus Aristotelicum and extensions), cross-encoder reranking |
 | Data | PostgreSQL 15 + pgvector | Conversation store, embeddings, CMS content |
 | CMS | Directus (self-hosted) | Article/content management, multilingual (EN/EL) publishing |
@@ -41,7 +41,7 @@ All components are self-hostable and run on Linux. No proprietary runtime depend
 
 CPU-only operation is possible for evaluation (slow: minutes per response) but not recommended for production use. Disk: 100 GB SSD minimum (model weights, corpus, database, growth).
 
-The reference deployment deliberately runs `--parallel 1` inference with a stable context window; concurrency is handled by request queueing with honest user-facing status, not by silently degrading context. This is a design choice discussed during onboarding.
+The reference deployment deliberately favours a stable context window over raw concurrency; load is handled by request queueing with honest user-facing status, not by silently degrading context. This is a design choice discussed during onboarding.
 
 ## 4. Deployment Models
 
@@ -49,7 +49,7 @@ The reference deployment deliberately runs `--parallel 1` inference with a stabl
 We deploy and maintain the full stack in **your** cloud tenancy (GCP/AWS/Azure/any IaaS). You hold the infrastructure account, network controls, and data residency; we provide the software, deployment automation, and updates. Typical time-to-live: 1-2 weeks.
 
 ### 4.2 On-Premises / Air-Gapped
-Full offline installation from signed artifacts: model weights (GGUF), corpus package, database seeds, application bundle. No outbound network dependency at runtime. Update delivery via signed artifact drops. Suited to defense-adjacent, archival, and restricted-data environments.
+Full offline installation from signed artifacts: model weights, corpus package, database seeds, application bundle. No outbound network dependency at runtime. Update delivery via signed artifact drops. Suited to defense-adjacent, archival, and restricted-data environments.
 
 ### 4.3 Evaluation Sandbox
 A scoped pilot (typically one persona, one department, 90 days) on minimal hardware, with benchmark validation against your own question sets before any commitment. The public demo ([HuggingFace Space](https://huggingface.co/spaces/thevasilis/daimones)) gives a zero-friction first impression but is rate-limited and single-turn — the sandbox is the real evaluation vehicle.
@@ -59,7 +59,7 @@ A scoped pilot (typically one persona, one department, 90 days) on minimal hardw
 The platform source, RAG corpus, and persona system prompts are **proprietary** and delivered under an institutional license. A sovereign deployment includes:
 
 - Application bundle (backend, frontend, CMS configuration)
-- Model weights and quantization profile (open-weight, license-compatible)
+- Open-weight model weights, license-compatible, with deployment configuration
 - Licensed corpus package with provenance documentation
 - Persona configuration (Aristotle shipped; additional personas by arrangement)
 - Deployment runbooks for your operations team

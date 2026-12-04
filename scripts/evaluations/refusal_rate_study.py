@@ -152,8 +152,8 @@ def classify_response(text):
 # ─── API Callers ───
 
 def call_daimones(question, q_idx):
-    """Call local daïmōnes API (llama-server on port 8001)."""
-    url = "http://localhost:8001/v1/chat/completions"
+    """Call the local daïmōnes API (OpenAI-compatible endpoint)."""
+    url = os.environ.get("DAIMONES_API_URL", "http://localhost:8000/v1/chat/completions")
     payload = json.dumps({
         "model": "local-model",
         "messages": [

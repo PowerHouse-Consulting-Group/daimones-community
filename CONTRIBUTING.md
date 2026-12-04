@@ -1,79 +1,49 @@
-# 🤝 Contributing to daïmōnes Community
+# Contributing to the daïmōnes community repository
 
-Thank you for your interest in contributing to daïmōnes! This guide covers how to contribute to our **community repository**.
+Thank you for your interest in daïmōnes, The Digital Lyceum. This repository is the public layer of a hosted product: documentation, benchmark data, infographics and community process. **The platform source code, retrieval corpus, persona prompts and model-serving configuration are proprietary and are not accepted or published here.**
 
-## 📋 What You Can Contribute
+## What helps most
 
-### 1. Bug Reports 🐛
-Found a bug in the platform? Use our [Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.md).
+### 1. Aristotle feedback (highest value)
+Help us improve Aristotle's answers. Use the [Aristotle Feedback template](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=aristotle_feedback.md).
 
-**Good bug reports include:**
-- Clear description of the issue
-- Steps to reproduce
-- Expected vs actual behavior
-- Screenshots (if applicable)
-- Environment details (browser, OS, device)
-
-### 2. Feature Requests ✨
-Have an idea to improve daïmōnes? Use our [Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.md).
-
-**Good feature requests include:**
-- Problem statement
-- Proposed solution
-- Use case / benefit to community
-- Alternatives considered
-
-### 3. Aristotle Feedback 🏛️
-Help us improve Aristotle's responses! Use our [Aristotle Feedback Template](.github/ISSUE_TEMPLATE/aristotle_feedback.md).
-
-**We especially need help with:**
+We especially need review of:
 - Polytonic Greek orthography (accents, breathings)
-- Translation accuracy (English/Modern Greek)
-- Philosophical accuracy
-- Source attribution
+- Translation accuracy (English and Modern Greek)
+- Philosophical accuracy against the primary texts
+- Source attribution (for example Nicomachean Ethics II.6, 1106b36)
 
-### 4. Documentation 📚
-Help improve our user guides, FAQs, and documentation.
+A good report includes the question you asked, the answer you received, what is wrong, the correct form if you know it, and a source reference.
 
-## 🚀 How to Contribute
+### 2. Bug reports
+Something broken on [daimones.ai](https://daimones.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo) or the Hugging Face demo? Use the [Bug Report template](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=bug_report.md) with steps to reproduce, expected versus actual behaviour, and your browser, OS and device.
 
-### Step 1: Check Existing Issues
-Before creating a new issue, search to see if it already exists.
+### 3. Feature requests
+Use the [Feature Request template](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=feature_request.md). State the problem first, then the proposed solution and the alternatives you considered.
 
-### Step 2: Create an Issue
-Use our templates:
-- [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md)
-- [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md)
-- [Aristotle Feedback](.github/ISSUE_TEMPLATE/aristotle_feedback.md)
+### 4. Documentation
+Pull requests that fix errors or clarify files under `docs/` are welcome. Keep changes small and factual.
 
-### Step 3: Engage with the Community
-- Respond to comments on your issue
-- Help triage other issues
-- Share your expertise
+## How to contribute
 
-## 📖 Code of Conduct
+1. Search [existing issues](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues) first.
+2. Open an issue with the right template, or start a [discussion](https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions) for open questions.
+3. For documentation changes, fork the repository, make a focused change, and open a pull request that follows the pull request template.
+4. Respond to comments on your issue or pull request.
 
-Please read our [Code of Conduct](CODE_OF_CONDUCT.md) to understand how we interact as a community.
+## Ground rules
 
-## 🎯 Areas We Need Help
+- Be accurate. Do not paste material you do not have the right to share.
+- Do not include credentials, private data or anything that exposes infrastructure.
+- Report security problems privately to architect@daimones.ai, as described in the [security policy](SECURITY.md), never in a public issue.
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-| Area | Description | Priority |
-|------|-------------|----------|
-| **Greek Orthography** | Verify Polytonic Greek accents & breathings | 🔴 High |
-| **Translation** | Improve English/Modern Greek translations | 🔴 High |
-| **Philosophy** | Verify Aristotelian accuracy | 🔴 High |
-| **Documentation** | Improve user guides | 🟡 Medium |
-| **Testing** | Test new features | 🟡 Medium |
-| **Community** | Moderate discussions | 🟢 Low |
+## Contact
 
-## 📞 Questions?
+- General questions: [Discussions](https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions)
+- Partnerships and institutional inquiries: architect@daimones.ai
+- Support: support@daimones.ai
 
-- **General inquiries:** Open a discussion
-- **Technical issues:** Create a bug report
-- **Partnership inquiries:** architect@daimones.ai
+daïmōnes is built by PowerHouse Consulting Group Pte Ltd, Singapore.
 
----
-
-**Thank you for contributing to daïmōnes!** 🏛️
-
-*Last Updated:* February 27, 2026
+*Last updated: December 2026*

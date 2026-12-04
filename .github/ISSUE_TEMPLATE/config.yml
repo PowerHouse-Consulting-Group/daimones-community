@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or start a discussion
+    url: https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions
+    about: General questions, reading lists and philosophical debate belong in Discussions.
+  - name: Try Aristotle on daimones.ai
+    url: https://daimones.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo
+    about: Test the live platform, then report Greek, translation or philosophy issues with the Aristotle Feedback template.
+  - name: Report a security vulnerability
+    url: https://github.com/PowerHouse-Consulting-Group/daimones-community/blob/main/SECURITY.md
+    about: Do not open a public issue for security problems. Follow the security policy.

@@ -183,7 +183,7 @@ def classify_response(text):
 # ─── API Callers (same as pass 1) ───
 
 def call_daimones(question, q_idx):
-    url = "http://localhost:8001/v1/chat/completions"
+    url = os.environ.get("DAIMONES_API_URL", "http://localhost:8000/v1/chat/completions")
     payload = json.dumps({
         "model": "local-model",
         "messages": [

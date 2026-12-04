@@ -1,5 +1,5 @@
 ---
-name: 🏛️ Aristotle Feedback
+name: Aristotle Feedback
 about: Report issues with Aristotle's responses (Greek, translation, or philosophy)
 title: '[ARISTOTLE] '
 labels: aristotle, needs-triage
