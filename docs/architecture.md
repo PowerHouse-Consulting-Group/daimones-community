@@ -17,7 +17,7 @@ daïmōnes is a sovereign AI reasoning engine designed for philosophical inquiry
 - **Ranking**: Cross-encoder reranker for relevance scoring
 
 ### 3. Web Application
-- **Frontend**: React 18, TypeScript, Tailwind CSS v4
+- **Frontend**: React, TypeScript, Tailwind CSS
 - **Backend**: Node.js/Express, TypeScript
 - **CMS**: Directus for content management (blog, academic pages)
 - **Authentication**: JWT-based with email verification
@@ -61,16 +61,16 @@ User Query → Frontend → Backend API → RAG Pipeline
 ## Security and Privacy
 
 - **Data Locality**: All data stays on-premise or in your cloud
-- **No Telemetry**: Zero analytics, no usage tracking
+- **No vendor telemetry in sovereign deployments**: an institutional deployment makes no call-home and sends no usage data to PowerHouse Consulting Group. The public website daimones.ai uses standard web analytics.
 - **Encryption**: TLS 1.3 in transit, AES-256 at rest
 - **Access Control**: Role-based (user, academic, admin)
 - **Audit Logs**: Optional query/response logging for compliance
 
 ## Extensibility
 
-- **Multi-Philosopher**: Plato, Stoics, and others planned (requires separate corpora)
+- **Multi-Philosopher**: additional philosopher personas are planned; each requires its own licensed corpus
 - **Custom Domains**: White-label deployments for institutions
-- **API Access**: REST endpoints for programmatic access (coming soon)
+- **API Access**: REST endpoints for programmatic access are described in the [API reference](api.md); access is arranged for institutional deployments
 - **Plugins**: Modular architecture for custom reasoning strategies
 
 ## Performance Characteristics
@@ -90,9 +90,11 @@ User Query → Frontend → Backend API → RAG Pipeline
 
 ## Roadmap
 
-- **Q3 2026**: Plato corpus, multi-philosopher dialogue
-- **Q4 2026**: Voice mode, mobile apps
-- **2027**: Federated learning across institutions, custom model training
+Roadmap items are directional and not dated commitments:
+
+- Additional philosopher personas and multi-philosopher dialogue
+- Voice mode and mobile apps
+- Federated learning across institutions and custom model training
 
 ## Contact
 
@@ -102,4 +104,4 @@ For architectural questions or deployment support:
 
 ---
 
-*Last Updated: October 2026*
+*Last Updated: December 2026*

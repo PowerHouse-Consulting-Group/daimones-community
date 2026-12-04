@@ -2,7 +2,7 @@
 
 *For institutional buyers: universities, research departments, and organizations that require AI infrastructure under their own control.*
 
-**Last Updated:** October 2026 · **Contact:** architect@daimones.ai
+**Last Updated:** December 2026 · **Contact:** architect@daimones.ai
 
 ---
 
@@ -21,7 +21,7 @@ This is the same architecture that runs the public platform at daimones.ai — a
 
 | Layer | Component | Role |
 |-------|-----------|------|
-| Inference | inference server (inference runtime) | Open-weight model serving, OpenAI-compatible API |
+| Inference | Open-weight model server | Model serving behind an OpenAI-compatible API |
 | Retrieval | RAG service + reranker | Embedding retrieval over the licensed primary-source corpus (Corpus Aristotelicum and extensions), cross-encoder reranking |
 | Data | PostgreSQL 15 + pgvector | Conversation store, embeddings, CMS content |
 | CMS | Directus (self-hosted) | Article/content management, multilingual (EN/EL) publishing |
@@ -41,7 +41,7 @@ All components are self-hostable and run on Linux. No proprietary runtime depend
 
 CPU-only operation is possible for evaluation (slow: minutes per response) but not recommended for production use. Disk: 100 GB SSD minimum (model weights, corpus, database, growth).
 
-The reference deployment deliberately runs `[serving flag removed]` inference with a stable context window; concurrency is handled by request queueing with honest user-facing status, not by silently degrading context. This is a design choice discussed during onboarding.
+The reference deployment deliberately favours a stable context window over raw concurrency; load is handled by request queueing with honest user-facing status, not by silently degrading context. This is a design choice discussed during onboarding.
 
 ## 4. Deployment Models
 
@@ -59,7 +59,7 @@ A scoped pilot (typically one persona, one department, 90 days) on minimal hardw
 The platform source, RAG corpus, and persona system prompts are **proprietary** and delivered under an institutional license. A sovereign deployment includes:
 
 - Application bundle (backend, frontend, CMS configuration)
-- Model weights and quantization profile (open-weight, license-compatible)
+- Open-weight model weights, license-compatible, with deployment configuration
 - Licensed corpus package with provenance documentation
 - Persona configuration (Aristotle shipped; additional personas by arrangement)
 - Deployment runbooks for your operations team

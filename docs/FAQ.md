@@ -1,6 +1,6 @@
-# ❓ daïmōnes Frequently Asked Questions
+# daïmōnes Frequently Asked Questions
 
-## 🏛️ About daïmōnes
+## About daïmōnes
 
 ### What is daïmōnes?
 daïmōnes is an AI-powered philosophical dialogue platform featuring customized philosopher personas as your guides to wisdom. Engage in deep philosophical inquiry using Polytonic Ancient Greek, Modern Greek, and English.
@@ -13,7 +13,7 @@ We offer a **Free Tier** with 3 messages per day. For unlimited access and advan
 
 ---
 
-## 💬 Using the Platform
+## Using the Platform
 
 ### How do I start a dialogue?
 1. Visit [daimones.ai](https://daimones.ai)
@@ -35,7 +35,7 @@ Yes! Registered users can:
 
 ---
 
-## 🏛️ Aristotle Feedback
+## Aristotle Feedback
 
 ### How can I help improve the platform personas?
 We welcome feedback on:
@@ -54,7 +54,7 @@ We maintain strict orthographic standards. If you find errors, please report the
 
 ---
 
-## 💳 Subscriptions
+## Subscriptions
 
 ### What's included in the Free Tier?
 - 3 messages per day
@@ -70,7 +70,7 @@ We maintain strict orthographic standards. If you find errors, please report the
 
 ### What's included in Archon ($99.99/month)?
 - Everything in Disciple, plus:
-- All philosopher personas (Plato, Marcus Aurelius, more)
+- Additional philosopher personas as they are released
 - Voice Mode (speak with the Oracle)
 - Priority response queue
 - Early access to new features
@@ -81,7 +81,7 @@ Yes! Universities and research institutions can deploy daïmōnes as a sovereign
 
 ---
 
-## 🔧 Technical Issues
+## Technical Issues
 
 ### The platform isn't loading. What should I do?
 1. Clear your browser cache (Ctrl+Shift+R / Cmd+Shift+R)
@@ -101,7 +101,7 @@ Click "Forgot Password" on the login page, or contact **architect@daimones.ai** 
 
 ---
 
-## 🎓 For Researchers
+## For Researchers
 
 ### Can I use daïmōnes for academic research?
 Absolutely! We offer special tools for researchers:
@@ -122,10 +122,10 @@ https://daimones.ai
 
 ---
 
-## 🤝 Community
+## Community
 
 ### How can I contribute?
-We welcome contributions! See our [Contributing Guide](CONTRIBUTING.md) for ways to help:
+We welcome contributions! See our [Contributing Guide](../CONTRIBUTING.md) for ways to help:
 - Report bugs
 - Suggest features
 - Improve Greek orthography
@@ -133,10 +133,10 @@ We welcome contributions! See our [Contributing Guide](CONTRIBUTING.md) for ways
 - Moderate discussions
 
 ### Do you have a Code of Conduct?
-Yes! Please read our [Code of Conduct](CODE_OF_CONDUCT.md) to understand how we interact as a community.
+Yes! Please read our [Code of Conduct](../CODE_OF_CONDUCT.md) to understand how we interact as a community.
 
 ### Where can I discuss daïmōnes with others?
-Use our [Discussions](../../discussions) tab for:
+Use our [Discussions](https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions) tab for:
 - General chat about philosophy
 - Feature discussions
 - Community announcements
@@ -144,20 +144,20 @@ Use our [Discussions](../../discussions) tab for:
 
 ---
 
-## 📞 Contact
+## Contact
 
 | Purpose | Contact |
 |---------|---------|
-| **Technical Support** | [Bug Report](../../issues/new?template=bug_report.md) |
-| **Feature Requests** | [Feature Request](../../issues/new?template=feature_request.md) |
-| **Aristotle Feedback** | [Aristotle Feedback](../../issues/new?template=aristotle_feedback.md) |
-| **General Inquiries** | [Discussion](../../discussions) |
+| **Technical Support** | [Bug Report](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=bug_report.md) |
+| **Feature Requests** | [Feature Request](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=feature_request.md) |
+| **Aristotle Feedback** | [Aristotle Feedback](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new?template=aristotle_feedback.md) |
+| **General Inquiries** | [Discussion](https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions) |
 | **Partnerships** | architect@daimones.ai |
 | **Academic Licenses** | architect@daimones.ai |
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 | Resource | Description |
 |----------|-------------|
@@ -170,6 +170,6 @@ Use our [Discussions](../../discussions) tab for:
 
 ---
 
-**Have a question not answered here?** [Start a discussion](../../discussions) or [create an issue](../../issues/new/choose)!
+**Have a question not answered here?** [Start a discussion](https://github.com/PowerHouse-Consulting-Group/daimones-community/discussions) or [create an issue](https://github.com/PowerHouse-Consulting-Group/daimones-community/issues/new/choose)!
 
-*Last Updated:* October 1, 2026
+*Last Updated:* December 2026

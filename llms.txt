@@ -1,7 +1,7 @@
 # daïmōnes Community
 
 **Name:** daïmōnes
-**Description:** Sovereign AI reasoning engine for philosophical inquiry. Authentic dialectic dialogue grounded in classical corpora — free from corporate alignment constraints. Aristotle is the first persona.
+**Description:** Hosted sovereign AI reasoning engine for philosophical inquiry. Authentic dialectic dialogue grounded in classical corpora — free from corporate alignment constraints. Aristotle is the first persona.
 **Website:** https://daimones.ai
 **Live demo:** https://huggingface.co/spaces/thevasilis/daimones (no signup, single-turn)
 **Blog:** https://daimones.ai/blog (mirror: https://daimones.hashnode.dev)
@@ -39,6 +39,6 @@
 ## Business
 - **Company:** PowerHouse Consulting Group Pte Ltd
 - **Location:** Singapore
-- **Pricing:** Free tier (3 messages/day) · Disciple $9.99/mo or $79/yr · Archon $99.99/mo
+- **Pricing:** Free tier (3 messages/day) · Disciple $9.99/mo or $79/yr with a 14-day free trial, no card · Archon $99.99/mo, no trial
 - **Licenses:** MIT (community repo), Proprietary (main platform)
-- **Institutional:** https://daimones.ai/billing
+- **Institutional:** architect@daimones.ai (see docs/deployment.md)

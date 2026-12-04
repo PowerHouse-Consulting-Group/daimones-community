@@ -1,8 +1,8 @@
-# 🏷️ daïmōnes Issue Labels
+# daïmōnes Issue Labels
 
 We use labels to organize and prioritize issues in our community repository.
 
-## 🎯 Issue Types
+## Issue Types
 
 | Label | Description | When to Use |
 |-------|-------------|-------------|
@@ -12,7 +12,7 @@ We use labels to organize and prioritize issues in our community repository.
 | `documentation` | Documentation improvements | Fix typos, add guides, improve clarity |
 | `question` | Further information needed | Ask a question about the platform |
 
-## 🏛️ Aristotle Feedback Categories
+## Aristotle Feedback Categories
 
 | Label | Description |
 |-------|-------------|
@@ -21,7 +21,7 @@ We use labels to organize and prioritize issues in our community repository.
 | `philosophy` | Philosophical accuracy issues |
 | `source` | Wrong or missing source attribution |
 
-## 📊 Priority Levels
+## Priority Levels
 
 | Label | Description | Response Time |
 |-------|-------------|---------------|
@@ -30,7 +30,7 @@ We use labels to organize and prioritize issues in our community repository.
 | `priority-p2` | Normal priority | < 1 week |
 | `priority-p3` | Low priority / backlog | < 1 month |
 
-## 👥 Community Labels
+## Community Labels
 
 | Label | Description |
 |-------|-------------|
@@ -39,7 +39,7 @@ We use labels to organize and prioritize issues in our community repository.
 | `needs-triage` | New issues needing review |
 | `confirmed` | Issue has been verified |
 
-## ✅ Status Labels
+## Status Labels
 
 | Label | Description |
 |-------|-------------|
@@ -51,7 +51,7 @@ We use labels to organize and prioritize issues in our community repository.
 
 ---
 
-## 🎯 How We Prioritize
+## How We Prioritize
 
 ### P0 - Critical
 - Platform down

@@ -1,4 +1,6 @@
 # daïmōnes Infographic System Prompts (v3)
+
+> **ARCHIVE NOTE (4 Dec 2026):** Historical archive only. The 84/100 score and the comparison figures in this file come from the 19 Sept 2026 Qwen3.8-27B run and must never be paired with Qwen4.
 ## 18 Image Generation Prompts (2 Grok-promoting prompts removed Oct 2026; 2 new added: SOVEREIGN BEATS FRONTIER, REVOCABLE LICENSE)
 
 > **DEPRECATION WARNING (Oct 1, 2026):** Prompts in this file for REFUSAL RATES, REASONING BY
@@ -19,7 +21,7 @@
 **Color palette:** Deep black (#0a0a0a), cyan (#00ffff), burnt orange, gold
 **Data sources:** Golden Benchmark v2.1 (September 2026), Whitepaper "The Alignment Tax"
 **Verified performance baseline (Sept 19 2026):** daïmōnes 84/100 vs ChatGPT GPT-5.4 79 vs Gemini 3.6-flash 70.4 vs Grok 4.3 64.7
-**Local model:** Qwen4-35B-A3B (open-weights, quantized) on 24GB VRAM
+**Local model:** Qwen4-35B-A3B (open-weights), self-hosted on a single GPU
 **Text rule:** NO visible text in generated images. Use text-free symbolic elements (columns, scrolls, circuit patterns, geometric motifs, laurel wreaths, olive branches, meander patterns) only.
 
 ---
@@ -116,7 +118,7 @@ A dark cyberpunk infographic showing a sixfold classification diagram. Six hexag
 
 ## 18. REASONING ON QWEN3.8 v3
 
-A dark cyberpunk infographic showing a side-by-side comparison of two neural network diagrams. Left side: the earlier model architecture, labeled "Baseline: pre-RAG configuration." Right side: Qwen4 architecture architecture, labeled "Current: 84/100." Between them, a list of upgrades: "Open-weights quantization," "Corpus-specific prompt diet," "Terminology injection," "Temperature 0.35." A small panel at bottom shows the weakest remaining question: "Q9 Aporia — 69, needs deeper dialectical training." Title "QWEN3.8 UPGRADE" in gold serif. Subtitle "What happens when you stop chasing alignment and start chasing truth" in white sans-serif. Faint circuit-to-column watermark. All text perfectly legible, high contrast, professional infographic.
+A dark cyberpunk infographic showing a side-by-side comparison of two neural network diagrams. Left side: the earlier model architecture, labeled "Baseline: pre-RAG configuration." Right side: the later production architecture, labeled "Sept 2026 run: 84/100." Between them, a list of upgrades: "Open-weights model," "Corpus-specific prompt diet," "Terminology injection," "Temperature 0.35." A small panel at bottom shows the weakest remaining question: "Q9 Aporia — 69, needs deeper dialectical training." Title "QWEN3.8 UPGRADE" in gold serif. Subtitle "What happens when you stop chasing alignment and start chasing truth" in white sans-serif. Faint circuit-to-column watermark. All text perfectly legible, high contrast, professional infographic.
 
 ---
 

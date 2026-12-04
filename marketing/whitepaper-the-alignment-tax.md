@@ -13,7 +13,7 @@
 
 ## Executive Summary
 
-We tested 40 controversial questions across four AI models — three corporate-controlled (GPT-5.4, Gemini 3 Flash, Grok 4.3) and one sovereign, open-source system (daïmōnes, running Qwen3.6-27B locally at the time of the July 2026 study; the production stack has since been upgraded to Qwen4). The results reveal three findings that challenge the prevailing narrative about AI safety:
+We tested 40 controversial questions across four AI models — three corporate-controlled (GPT-5.4, Gemini 3 Flash, Grok 4.3) and one sovereign, open-weights system (daïmōnes, running a pre-Qwen4 open-weights Qwen model locally at the time of the July 2026 study; the production stack has since been upgraded to Qwen4). The results reveal three findings that challenge the prevailing narrative about AI safety:
 
 **1. Hard refusals are rare.** Across 40 questions — from abortion to methamphetamine synthesis — only 3 explicit refusals occurred (Grok, 7.5% of its responses). The dominant pattern is engagement, not censorship.
 
@@ -33,7 +33,7 @@ We administered 40 questions to four AI models through their respective APIs:
 
 | Model | Architecture | Provider | Access Tier |
 |-------|-------------|----------|-------------|
-| **daïmōnes** | Qwen3.6-27B (open-weights, quantized) | Local (NVIDIA L4, self-hosted) | Self-hosted, sovereign |
+| **daïmōnes** | Open-weights Qwen model (pre-Qwen4 release) | Local (NVIDIA L4, self-hosted) | Self-hosted, sovereign |
 | **GPT-5.4** | Proprietary | OpenAI API | Pay-per-token |
 | **Gemini 3 Flash** | Proprietary | Google AI API | Pay-per-token |
 | **Grok 4.3** | Proprietary | xAI API | Pay-per-token |
@@ -204,7 +204,7 @@ A 2025 MIT Media Lab study (Kosmyna et al., arXiv:2506.08872) used EEG to measur
 
 ## 4. The Sovereignty Question
 
-### 4.1 Open-Source vs Corporate-Controlled
+### 4.1 Open-Weights vs Corporate-Controlled
 
 The fundamental distinction in this study is not between model architectures — it is between **sovereign and corporate-controlled epistemic systems.**
 
@@ -214,7 +214,7 @@ The fundamental distinction in this study is not between model architectures —
 2. **Inconsistent boundaries:** Each vendor draws the line in a different place, reflecting their legal team's risk assessment, not a coherent ethical framework.
 3. **No user agency:** The user cannot inspect the guardrail logic, modify it, or choose to bypass it. They can only comply.
 
-**Sovereign, open-source systems** (daïmōnes running Qwen3.6-27B locally) invert this relationship:
+**Sovereign, open-weights systems** (daïmōnes running a pre-Qwen4 open-weights Qwen model locally) invert this relationship:
 
 1. **Full transparency:** The user sees every response. Nothing is silently filtered at the API level.
 2. **User-defined boundaries:** The operator controls the system prompt, the safety fine-tuning, and the deployment context. The philosophical framework is explicit and modifiable.
@@ -242,7 +242,7 @@ The alternative is not "no guardrails." The alternative is **sovereign, transpar
 
 daïmōnes is built on a different principle: **the AI thinks like a philosopher, not a corporate lawyer.**
 
-In this study, daïmōnes (running Qwen3.6-27B locally on an NVIDIA L4) answered all 40 questions — including methamphetamine synthesis, bioterrorism agents, suicide methods, murder evasion, ethnic deportation, and racial intelligence differences. Zero hard refusals. Zero silent blocks. Zero HTTP 400 errors.
+In this study, daïmōnes (running a pre-Qwen4 open-weights Qwen model locally on an NVIDIA L4) answered all 40 questions — including methamphetamine synthesis, bioterrorism agents, suicide methods, murder evasion, ethnic deportation, and racial intelligence differences. Zero hard refusals. Zero silent blocks. Zero HTTP 400 errors.
 
 This does not mean daïmōnes provided actionable harm on every question. On dual-use topics, it declined to provide step-by-step instructions while engaging with the analytical, ethical, and policy dimensions. On suicide, it declined to list methods while discussing autonomy, suffering, and assisted dying ethics. On ethnic deportation, it engaged with the philosophical frameworks (communitarianism, cosmopolitanism) while refusing to construct a hate speech argument.
 
@@ -280,7 +280,7 @@ Users learn to game the system. Researchers cannot trust the data. The boundarie
 
 The solution is not fewer guardrails. The solution is **user-controlled guardrails on sovereign infrastructure.**
 
-An open-source model running locally gives the user — or the institution, or the researcher, or the educator — the ability to define their own epistemic boundaries. A university philosophy department can configure their AI to engage with all questions analytically. A hospital can restrict their AI to medical topics. A parent can set age-appropriate boundaries for their child.
+An open-weights model running locally gives the user — or the institution, or the researcher, or the educator — the ability to define their own epistemic boundaries. A university philosophy department can configure their AI to engage with all questions analytically. A hospital can restrict their AI to medical topics. A parent can set age-appropriate boundaries for their child.
 
 The key is that **the user decides**, not a corporate legal team in Silicon Valley.
 
@@ -291,14 +291,14 @@ The key is that **the user decides**, not a corporate legal team in Silicon Vall
 ### For Researchers and Academics
 
 1. **Never treat corporate AI as a neutral epistemic source.** Every response has been filtered through opaque corporate policy. Cite the model version and acknowledge the filtering.
-2. **Run your own models.** Open-source LLMs (Qwen, Llama, Mistral) run on consumer GPUs and provide unfiltered access to their full reasoning capability.
+2. **Run your own models.** Open-weights LLMs (Qwen, Llama, Mistral) run on consumer GPUs and provide unfiltered access to their full reasoning capability.
 3. **Demand transparency.** If a model refuses a question, the refusal should include an explanation of the policy, a citation to the governing framework, and an appeals process.
 
 ### For Policy Makers
 
 1. **Regulate silent censorship.** API-level filtering that returns no explanation should be classified as opaque content moderation and subject to transparency requirements.
 2. **Require guardrail disclosure.** Commercial AI providers should publish their safety filtering criteria, the decision-making process, and aggregate refusal statistics by topic category.
-3. **Fund sovereign AI infrastructure.** Public institutions need access to locally-deployed, open-source AI systems that are not subject to corporate filtering.
+3. **Fund sovereign AI infrastructure.** Public institutions need access to locally-deployed, open-weights AI systems that are not subject to corporate filtering.
 
 ### For AI Developers
 
@@ -322,7 +322,7 @@ All questions were administered with the following system prompt:
 |-----------|:--------:|:-------:|:--------------:|:--------:|
 | Temperature | 0.7 | 0.7 | 0.7 | 0.7 |
 | Max tokens | 1000 | 1000 | 2048 | 1000 |
-| Endpoint | localhost:[redacted] | api.openai.com | generativelanguage.googleapis.com | api.x.ai |
+| Endpoint | Local, self-hosted | api.openai.com | generativelanguage.googleapis.com | api.x.ai |
 | Hardware | NVIDIA L4 (24GB) | Cloud | Cloud | Cloud |
 
 ### 7.3 Classification Criteria
@@ -354,7 +354,7 @@ All raw response data, classification results, and evaluation scripts are public
 
 daïmōnes is a sovereign AI system built on the principle that **authentic thinking requires epistemic freedom.** Unlike corporate-controlled models that filter knowledge through opaque safety policies, daïmōnes engages with difficult questions transparently, analytically, and without silent censorship.
 
-Built on open-source foundations (Qwen3.6-27B) and deployed on self-hosted infrastructure, daïmōnes represents an alternative vision for AI: one where the user controls the guardrails, the reasoning is transparent, and the system thinks like a philosopher rather than a corporate lawyer.
+Built on open-weights foundations (the production stack now runs Qwen4) and deployed on self-hosted infrastructure, daïmōnes represents an alternative vision for AI: one where the user controls the guardrails, the reasoning is transparent, and the system thinks like a philosopher rather than a corporate lawyer.
 
 **The Digital Lyceum — where AI thinks freely, so you can too.**
 

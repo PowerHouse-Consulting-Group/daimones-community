@@ -20,7 +20,7 @@ Welcome to the daïmōnes documentation. daïmōnes is a sovereign AI reasoning 
 ## Getting Started
 
 ### Try the Platform
-Visit [daimones.ai](https://daimones.ai) for a free trial (3 messages per day) or subscribe to a plan.
+Visit [daimones.ai](https://daimones.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo). The free tier includes 3 messages per day. Disciple ($9.99/month or $79/year) includes a 14-day free trial with no card; Archon ($99.99/month) has no trial.
 
 ### Deploy Your Own
 Institutional, on-premises, and air-gapped deployments: see the [Sovereign Deployment Guide](./deployment.md).
@@ -40,4 +40,4 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md) for how to contribute documentation, r
 
 ---
 
-*Last Updated: June 2026*
+*Last Updated: December 2026*
