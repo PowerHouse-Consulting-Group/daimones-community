@@ -6,7 +6,7 @@
 > come from data/benchmarks/*.json in this repo. See infographic-v3.md header for the verified
 > Sept 19 2026 baseline.
 
-**Last Updated:** 2026-12-01 09:00
+**Last Updated:** 2027-01-01 09:00
 
 ## Current Status
 
@@ -24,11 +24,11 @@
 - SILENT CENSORSHIP (used 1 time)
 
 **Rotation priority (oldest last used):**
-- The Corpus Problem (40 days ago)
-- VIRTUE ETHICS MISUNDERSTOOD (39 days ago)
-- AI CANNOT CREATE ART (39 days ago)
-- ARBITRARY BOUNDARIES (38 days ago)
-- Benchmark Progression (37 days ago)
+- The Corpus Problem (71 days ago)
+- VIRTUE ETHICS MISUNDERSTOOD (70 days ago)
+- AI CANNOT CREATE ART (70 days ago)
+- ARBITRARY BOUNDARIES (69 days ago)
+- Benchmark Progression (68 days ago)
 
 ## Next Generation Round: Long-Form Infographics
 
