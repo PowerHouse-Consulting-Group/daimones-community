@@ -84,8 +84,8 @@ User Query → Frontend → Backend API → RAG Pipeline
 ## Limitations
 
 - **Single GPU**: Not designed for high-traffic consumer applications
-- **No Fine-tuning**: Zero-shot with RAG (fine-tuning roadmap TBD)
-- **Language Support**: English + Polytonic Greek (Modern Greek via transliteration)
+- **Training corpus**: Trained on original Ancient Greek manuscripts rather than translations, with RAG over the original polytonic Greek texts at answer time
+- **Language Support**: Questions in Polytonic Ancient Greek, Modern Greek or English; answers in Polytonic Ancient Greek with English and Modern Greek translations
 - **Context Limit**: longer conversations require summarization
 
 ## Roadmap
